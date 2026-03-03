@@ -25,3 +25,5 @@ compile_commands.json
 /bazel-*
 _bazel
 .clwb
+MODULE.bazel
+MODULE.bazel.lock
